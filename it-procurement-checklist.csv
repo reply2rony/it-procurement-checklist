@@ -1,0 +1,13 @@
+item_id,item,category,requested_by,requested_date,quotes_compared,estimated_cost,status,approver,order_date,expected_delivery,received_date,priority,note
+PO-001,Sample: office laptop for a new team member,Hardware,Sample: Team Lead,2026-12-01,3,500,Received,Sample: IT Manager,2026-12-02,2026-12-05,2026-12-05,High,"Sample: delivered, tested, asset record created."
+PO-002,Sample: antivirus software licences for 10 computers,Software,Sample: IT Support,2026-12-02,2,200,Approved,Sample: IT Manager,,,,Medium,Sample: approved; order not yet placed.
+PO-003,Sample: network switch for the main office,Network,Sample: Network Admin,2026-12-03,3,300,Ordered,Sample: IT Manager,2026-12-06,2026-12-10,,High,Sample: ordered; expected delivery has passed — follow up with the vendor.
+PO-004,Sample: printer toner cartridges (pack of 4),Consumable,Sample: Admin,2026-12-04,2,80,Received,Sample: IT Manager,2026-12-05,2026-12-06,2026-12-06,Low,Sample: received and checked against the order.
+PO-005,Sample: backup software annual subscription,Service,Sample: IT Support,2026-12-05,1,150,Approved,,,,,Medium,Sample: approved but no approver name recorded — fix the log before ordering.
+PO-006,Sample: desktop computer for the front desk,Hardware,Sample: Admin,2026-12-06,3,400,Requested,,,,,Medium,Sample: request only; quotes still to be compared.
+PO-007,Sample: wireless access point for the meeting room,Network,Sample: Network Admin,2026-12-07,2,120,Ordered,Sample: IT Manager,2026-12-09,2026-12-12,,Medium,Sample: ordered; delivery expected today.
+PO-008,Sample: office software licences for 5 users,Software,Sample: Team Lead,2026-12-08,3,250,Delivered,Sample: IT Manager,2026-12-09,2026-12-11,,High,Sample: delivered but not yet tested or recorded as received.
+PO-009,Sample: uninterruptible power supply for the server room,Hardware,Sample: IT Support,2026-12-09,1,350,Approved,Sample: IT Manager,,,,High,Sample: only one quote compared — get a second quote before ordering.
+PO-010,Sample: cloud storage subscription for backups,Service,Sample: IT Manager,2026-12-10,2,100,Rejected,Sample: IT Manager,,,,Low,Sample: rejected — the current backup plan already covers it.
+PO-011,Sample: external hard drives for offline backups (x2),Hardware,Sample: IT Support,2026-12-10,3,160,Requested,,,,,Low,Sample: request only; need still to be confirmed.
+PO-012,Sample: projector for the training room,Hardware,Sample: Team Lead,2026-12-11,2,450,Requested,,,,,Medium,Sample: request only; delivery terms still to be agreed.
